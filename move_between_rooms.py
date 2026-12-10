@@ -17,7 +17,6 @@ print("Move commands: go south, go north, go east, go west")
 print("To quit, enter exit.")
 
 # loop forever
-
 while current_room != "exit":
     print(f"\nYou are in the {current_room}.")
     command = input("Enter your command: ").lower().split()
